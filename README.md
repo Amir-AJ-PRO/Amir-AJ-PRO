@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Amirhosein Alijani.png" alt="header" />
+</p>
+
 <h1 align="center">Hi, I'm Amir 👋</h1>
 <h3 align="center">Backend & Full-Stack Developer | Django Enthusiast</h3>
 
